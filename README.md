@@ -1,4 +1,4 @@
-# EXP-1-CHARACTERISTICS-OF-ZENER-DIDE
+ # EXP-1-CHARACTERISTICS-OF-ZENER-DIDE
 Experiment No.: 1
 Aim
 To plot the V-I characteristics of Zener Diode.
@@ -15,6 +15,8 @@ Theory
 Zener diode – The diodes, which are designed to operate in the breakdown region. The other name is avalanche diode. There are two types of breakdown in these diodes, namely avalanche and Zener breakdown. In avalanche breakdown, the conduction in reverse bias is due to avalanche multiplication of charge carriers. In Zener diode, breakdown is due to direct rupture of covalent bonds because of strong electric field. The actual intensity of the electric field strength that produces Zener breakdown voltage determines the breakdown voltage.
 
 Circuit diagram (forward and reverse bias)
+<img width="1535" height="862" alt="exp 1" src="https://github.com/user-attachments/assets/89cf81d7-4827-4526-bb41-b74b1810aac4" />
+<img width="1535" height="862" alt="exp 1 reverse bias" src="https://github.com/user-attachments/assets/36f39ea1-5565-4e52-9b84-a90e51a60563" />
 
 Procedure / simulation reference
 
